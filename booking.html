@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<script>document.documentElement.classList.add("js");if(/(?:\?|&)anim=off/.test(location.search))document.documentElement.classList.add("no-anim");</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>حجز موعد — مركز تداوي الطبي</title>
+<meta name="description" content="احجز موعدك في مركز تداوي الطبي أونلاين في أربعين ثانية.">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="booking.html">
+<a class="sr" href="#main">تخطَّ إلى المحتوى</a>
+<header class="hdr">
+  <div class="wrap hdr__in">
+    <a class="brand" href="index.html">
+      <span class="brand__mark" aria-hidden="true">تد</span>
+      <span><b>مركز تداوي الطبي</b><small>TADAWY MEDICAL CENTER</small></span>
+    </a>
+    <button class="burger" type="button" aria-label="القائمة" data-burger>☰</button>
+    <nav class="nav" aria-label="التنقل الرئيسي">
+      <a href="index.html">الرئيسية</a><a href="specialties.html">التخصصات</a><a href="doctors.html">الأطباء</a><a href="booking.html" class="is-on">حجز موعد</a><a href="about.html">عن المركز</a><a href="contact.html">تواصل معنا</a>
+    </nav>
+    <a class="btn btn--primary" href="booking.html">احجز موعدك</a>
+  </div>
+</header>
+<main id="main">
+
+<section class="sec">
+  <div class="wrap" style="display:grid;grid-template-columns:1.15fr .85fr;gap:32px;align-items:start">
+    <div class="form-card" data-reveal>
+      <h1 style="font-size:30px">احجز موعدك</h1>
+      <p style="color:var(--muted);margin-top:8px">املأ أربع خانات، وفريق الاستقبال يتصل بك في ٥ دقائق لتأكيد الميعاد.</p>
+      <form style="margin-top:22px" data-book-form>
+        <div class="grid2">
+          <div class="field"><label for="name">الاسم بالكامل</label><input id="name" name="name" required placeholder="مثال: منى عبد الرحمن"></div>
+          <div class="field"><label for="phone">رقم الموبايل</label><input id="phone" name="phone" type="tel" required placeholder="01xxxxxxxxx" inputmode="tel"></div>
+        </div>
+        <div class="grid2">
+          <div class="field"><label for="spec">التخصص</label><select id="spec" name="spec"><option value="باطنة">باطنة</option><option value="أطفال">أطفال</option><option value="أسنان">أسنان</option><option value="جلدية">جلدية</option><option value="نساء وتوليد">نساء وتوليد</option><option value="تحاليل وأشعة">تحاليل وأشعة</option><option value="عظام">عظام</option><option value="أنف وأذن">أنف وأذن</option><option value="تغذية">تغذية</option></select></div>
+          <div class="field"><label for="doc">الطبيب</label><select id="doc" name="doc"><option value="">أي طبيب متاح</option><option value="د. هدى الشاذلي">د. هدى الشاذلي — باطنة وسكر</option><option value="د. كريم عبد الله">د. كريم عبد الله — أطفال وحديثي الولادة</option><option value="د. سلمى فؤاد">د. سلمى فؤاد — جلدية وتجميل</option><option value="د. أحمد شوقي">د. أحمد شوقي — أسنان</option><option value="د. مروة حسن">د. مروة حسن — نساء وتوليد</option><option value="د. طارق منير">د. طارق منير — عظام وإصابات</option></select></div>
+        </div>
+        <div class="field"><label for="date">التاريخ</label><input id="date" name="date" type="date" required></div>
+        <div class="field"><label>الوقت</label>
+          <div class="slots" role="group" aria-label="اختر وقتًا">
+            <button type="button" class="slot" data-slot>١٠:٠٠ ص</button>
+            <button type="button" class="slot" data-slot>١١:٣٠ ص</button>
+            <button type="button" class="slot" data-slot>١:٠٠ م</button>
+            <button type="button" class="slot" data-slot disabled>٢:٣٠ م</button>
+            <button type="button" class="slot" data-slot>٤:٠٠ م</button>
+            <button type="button" class="slot" data-slot>٦:٣٠ م</button>
+            <button type="button" class="slot" data-slot>٨:٠٠ م</button>
+          </div>
+        </div>
+        <div class="field"><label for="notes">ملاحظات (تأمين، أعراض، تحاليل سابقة)</label><textarea id="notes" name="notes" rows="3" placeholder="اكتب شركة التأمين أو أي تفاصيل تساعد الطبيب"></textarea></div>
+        <button class="btn btn--accent btn--block" type="submit">تأكيد طلب الحجز</button>
+        <div class="note" data-book-note>تم استلام طلبك. في النسخة التجريبية لا يُرسل شيء — في النسخة الكاملة يصل الطلب إلى لوحة الاستقبال.</div>
+      </form>
+    </div>
+    <aside style="display:grid;gap:16px">
+      <div class="spec" data-reveal><h3>ما تحتاجه في الزيارة</h3>
+        <p style="margin-top:10px">بطاقة الرقم القومي، أي تحاليل أو أشعة سابقة، وقائمة الأدوية الحالية. لو الزيارة لطفل، أحضر شهادة التطعيمات.</p></div>
+      <div class="spec" data-reveal><h3>سياسة التأخير</h3>
+        <p style="margin-top:10px">لو تأخرت أكثر من ١٥ دقيقة نعيد ترتيبك مع أول فتحة متاحة، حتى لا يتأخر من بعدك.</p></div>
+      <div class="spec" data-reveal><h3>الإلغاء</h3>
+        <p style="margin-top:10px">اتصل قبل الموعد بساعتين على الأقل ونفتح الميعاد لغيرك مجانًا.</p></div>
+    </aside>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot__grid">
+      <div>
+        <div class="foot__brand"><span class="brand__mark" aria-hidden="true">تد</span><b style="margin:0">مركز تداوي الطبي</b></div>
+        <p>مركز طبي متكامل في مدينة نصر: ٩ تخصصات، معمل تحاليل وأشعة، وحجز أونلاين يفتح لك موعدًا في أقل من دقيقة.</p>
+      </div>
+      <div><b>الصفحات</b><a href="index.html">الرئيسية</a><a href="specialties.html">التخصصات</a><a href="doctors.html">الأطباء</a><a href="booking.html">حجز موعد</a><a href="about.html">عن المركز</a><a href="contact.html">تواصل معنا</a></div>
+      <div><b>التخصصات</b>
+        <a href="specialties.html">باطنة</a><a href="specialties.html">أطفال</a><a href="specialties.html">أسنان</a>
+        <a href="specialties.html">جلدية</a><a href="specialties.html">نساء وتوليد</a>
+      </div>
+      <div><b>تواصل</b>
+        <a href="tel:+20223456789">‎+20 2 2345 6789</a>
+        <a href="contact.html">١٢ شارع عباس العقاد، مدينة نصر</a>
+        <a href="contact.html">السبت – الخميس، ٩ ص – ١٠ م</a>
+      </div>
+    </div>
+    <div class="foot__end">
+      <span>© ٢٠٢٦ مركز تداوي الطبي — كل الحقوق محفوظة.</span>
+      <span>قالب VIZORA · نسخة تجريبية للعرض</span>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

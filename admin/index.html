@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>لوحة الإدارة — مركز تداوي الطبي</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/dash.css">
+</head>
+<body style="visibility:hidden">
+<div class="app">
+  <aside class="side">
+    <div class="side__brand">
+      <span class="side__mark" aria-hidden="true">تد</span>
+      <span><b>مركز تداوي الطبي</b><small>لوحة الإدارة — ديمو</small></span>
+    </div>
+    <a href="#overview" data-view="overview">نظرة عامة</a><a href="#appointments" data-view="appointments">المواعيد</a><a href="#doctors" data-view="doctors">الأطباء</a><a href="#patients" data-view="patients">المرضى</a>
+    <div class="side__foot">
+      <a href="../demo/index.html" data-logout>تسجيل الخروج</a>
+      <a href="../index.html">الموقع الرئيسي ↗</a>
+    </div>
+  </aside>
+  <div class="side__backdrop"></div>
+  <div class="main">
+    <header class="topbar">
+      <button class="burger-dash" type="button" aria-label="القائمة">☰</button>
+      <h1 id="view-title">نظرة عامة</h1>
+      <label class="search"><input type="search" placeholder="ابحث باسم المريض أو رقم الملف…" aria-label="بحث"></label>
+      <div class="topbar__user">
+        <span class="avatar" data-user-initial>ه</span>
+        <span><b data-user-name>د. هدى الشاذلي</b><small data-user-role>مديرة المركز</small></span>
+      </div>
+    </header>
+    <div class="content" data-shell="admin" style="visibility:hidden">
+
+      <section data-panel="overview">
+        <div class="page-title">
+          <div><h2>صباح الخير، <span data-user-name>—</span></h2><p>الأربعاء ٢ ديسمبر ٢٠٢٦ — ٣٤ موعدًا اليوم، ٦ في الانتظار</p></div>
+          <div class="toolbar"><button class="btn btn--ghost btn--sm">تصدير جدول اليوم</button>
+          <button class="btn btn--primary btn--sm" data-open-modal="modal-appointment">+ موعد جديد</button></div>
+        </div>
+        <div class="kpis">
+          <div class="kpi"><small>مواعيد اليوم</small><b>٣٤</b><span class="up">▲ ٦ عن أمس</span></div>
+          <div class="kpi"><small>مرضى جدد</small><b>١٢</b><span class="up">▲ ٣ هذا الأسبوع</span></div>
+          <div class="kpi"><small>إشغال الأطباء</small><b>٧٨٪</b><span class="up">▲ ٤٪</span></div>
+          <div class="kpi"><small>إيراد اليوم</small><b>١٨٬٤٠٠ ج.م</b><span class="down">▼ ٢٪ عن أمس</span></div>
+        </div>
+        <div class="two">
+          <div class="panel">
+            <div class="panel__head"><div><h3>مواعيد اليوم</h3><p>أول خمسة مواعيد — الباقي في قسم المواعيد</p></div>
+              <a class="btn btn--ghost btn--sm" href="#appointments" data-view-link>عرض الكل</a></div>
+            <div class="panel__body"><div class="timeline"><div class="tl"><div class="tl__time">٠٩:٣٠ ص</div><div><b>منى عبد الرحمن</b><small>د. هدى الشاذلي — باطنة</small></div>
+        <span class="tag tag--ok">مؤكد</span></div>
+<div class="tl"><div class="tl__time">١٠:٠٠ ص</div><div><b>أحمد سيد</b><small>د. كريم عبد الله — أطفال</small></div>
+        <span class="tag tag--ok">مؤكد</span></div>
+<div class="tl"><div class="tl__time">١٠:٤٥ ص</div><div><b>هدى مصطفى</b><small>د. سلمى فؤاد — جلدية</small></div>
+        <span class="tag tag--warn">متأخر ١٠ د</span></div>
+<div class="tl"><div class="tl__time">١١:٣٠ ص</div><div><b>طارق فؤاد</b><small>د. أحمد شوقي — أسنان</small></div>
+        <span class="tag tag--ok">مؤكد</span></div>
+<div class="tl"><div class="tl__time">١٢:١٥ م</div><div><b>سارة محمود</b><small>د. مروة حسن — نساء</small></div>
+        <span class="tag tag--info">في الانتظار</span></div></div></div>
+          </div>
+          <div class="panel">
+            <div class="panel__head"><div><h3>حِمل الأطباء</h3><p>مواعيد اليوم لكل طبيب</p></div></div>
+            <div class="panel__body">
+              <div class="cards3" style="grid-template-columns:1fr">
+                <div class="mini"><b>د. هدى الشاذلي</b><p>باطنة · ٩ مواعيد · ٤٥ دقيقة انتظار متوسط</p></div>
+                <div class="mini"><b>د. كريم عبد الله</b><p>أطفال · ٧ مواعيد · ١٨ دقيقة انتظار</p></div>
+                <div class="mini"><b>د. سلمى فؤاد</b><p>جلدية · ٥ مواعيد · ٢٥ دقيقة انتظار</p></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section data-panel="appointments" hidden>
+        <div class="page-title">
+          <div><h2>المواعيد</h2><p>جدول اليوم كامل — ابحث بالاسم أو الطبيب</p></div>
+          <div class="toolbar">
+            <div class="filters"><input type="search" placeholder="ابحث…" data-filter="#appointments-table"></div>
+            <button class="btn btn--primary btn--sm" data-open-modal="modal-appointment">+ موعد جديد</button>
+          </div>
+        </div>
+        <div class="panel">
+          <div class="panel__head"><div><h3>الأربعاء ٢ ديسمبر</h3><p>١٢ موعدًا معروضًا من ٣٤</p></div></div>
+          <div class="panel__body" style="padding:0">
+            <table id="appointments-table">
+              <thead><tr><th>الوقت</th><th>المريض</th><th>الطبيب</th><th>الحالة</th><th>الموبايل</th></tr></thead>
+              <tbody><tr><td><b>٠٩:٣٠ ص</b></td><td>منى عبد الرحمن</td><td>د. هدى الشاذلي — باطنة</td><td><span class="tag tag--ok">مؤكد</span></td><td dir="ltr">0100 111 2233</td></tr>
+<tr><td><b>١٠:٠٠ ص</b></td><td>أحمد سيد</td><td>د. كريم عبد الله — أطفال</td><td><span class="tag tag--ok">مؤكد</span></td><td dir="ltr">0101 222 3344</td></tr>
+<tr><td><b>١٠:٤٥ ص</b></td><td>هدى مصطفى</td><td>د. سلمى فؤاد — جلدية</td><td><span class="tag tag--warn">متأخر ١٠ د</span></td><td dir="ltr">0102 333 4455</td></tr>
+<tr><td><b>١١:٣٠ ص</b></td><td>طارق فؤاد</td><td>د. أحمد شوقي — أسنان</td><td><span class="tag tag--ok">مؤكد</span></td><td dir="ltr">0103 444 5566</td></tr>
+<tr><td><b>١٢:١٥ م</b></td><td>سارة محمود</td><td>د. مروة حسن — نساء</td><td><span class="tag tag--info">في الانتظار</span></td><td dir="ltr">0104 555 6677</td></tr>
+<tr><td><b>٠١:٠٠ م</b></td><td>يوسف عادل</td><td>د. هدى الشاذلي — باطنة</td><td><span class="tag tag--ok">مؤكد</span></td><td dir="ltr">0105 666 7788</td></tr>
+<tr><td><b>٠٢:٣٠ م</b></td><td>نادية سمير</td><td>د. طارق منير — عظام</td><td><span class="tag tag--bad">ملغي</span></td><td dir="ltr">0106 777 8899</td></tr>
+<tr><td><b>٠٤:٠٠ م</b></td><td>كريم مصطفى</td><td>د. كريم عبد الله — أطفال</td><td><span class="tag tag--ok">مؤكد</span></td><td dir="ltr">0107 888 9900</td></tr>
+<tr><td><b>٠٥:٣٠ م</b></td><td>ليلى حسن</td><td>د. سلمى فؤاد — جلدية</td><td><span class="tag tag--ok">مؤكد</span></td><td dir="ltr">0108 999 0011</td></tr>
+<tr><td><b>٠٦:٣٠ م</b></td><td>حسام رشاد</td><td>د. هدى الشاذلي — باطنة</td><td><span class="tag tag--info">في الانتظار</span></td><td dir="ltr">0109 000 1122</td></tr>
+<tr><td><b>٠٧:٤٥ م</b></td><td>إيمان فتحي</td><td>د. مروة حسن — نساء</td><td><span class="tag tag--ok">مؤكد</span></td><td dir="ltr">0110 111 2233</td></tr>
+<tr><td><b>٠٩:٠٠ م</b></td><td>عمر خالد</td><td>د. أحمد شوقي — أسنان</td><td><span class="tag tag--ok">مؤكد</span></td><td dir="ltr">0111 222 3344</td></tr></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section data-panel="doctors" hidden>
+        <div class="page-title"><div><h2>الأطباء</h2><p>المواعيد المعلنة لكل طبيب وإشغال اليوم</p></div></div>
+        <div class="panel">
+          <div class="panel__head"><div><h3>الفريق الطبي</h3><p>٦ أطباء معروضون من ١٤</p></div></div>
+          <div class="panel__body" style="padding:0">
+            <table>
+              <thead><tr><th>الطبيب</th><th>التخصص</th><th>أيام العمل</th><th>مواعيد اليوم</th><th>الحالة</th></tr></thead>
+              <tbody>
+                <tr><td><b>د. هدى الشاذلي</b></td><td>باطنة وسكر</td><td>سبت، اثنين، أربعاء</td><td>٩</td><td><span class="tag tag--warn">مزدحم</span></td></tr>
+                <tr><td><b>د. كريم عبد الله</b></td><td>أطفال</td><td>يوميًا ما عدا الجمعة</td><td>٧</td><td><span class="tag tag--ok">متاح</span></td></tr>
+                <tr><td><b>د. سلمى فؤاد</b></td><td>جلدية</td><td>أحد، ثلاثاء، خميس</td><td>٥</td><td><span class="tag tag--ok">متاح</span></td></tr>
+                <tr><td><b>د. أحمد شوقي</b></td><td>أسنان</td><td>سبت – خميس</td><td>٦</td><td><span class="tag tag--ok">متاح</span></td></tr>
+                <tr><td><b>د. مروة حسن</b></td><td>نساء وتوليد</td><td>أحد، اثنين، أربعاء</td><td>٤</td><td><span class="tag tag--ok">متاح</span></td></tr>
+                <tr><td><b>د. طارق منير</b></td><td>عظام</td><td>ثلاثاء، خميس</td><td>٣</td><td><span class="tag tag--ok">متاح</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section data-panel="patients" hidden>
+        <div class="page-title">
+          <div><h2>المرضى</h2><p>ملفات المرضى وآخر زيارة والرصيد</p></div>
+          <div class="filters"><input type="search" placeholder="ابحث باسم أو رقم ملف…" data-filter="#patients-table"></div>
+        </div>
+        <div class="panel">
+          <div class="panel__head"><div><h3>أحدث الملفات</h3><p>٦ ملفات معروضة من ١٬٢٤٠</p></div></div>
+          <div class="panel__body" style="padding:0">
+            <table id="patients-table">
+              <thead><tr><th>رقم الملف</th><th>الاسم</th><th>الموبايل</th><th>آخر زيارة</th><th>الرصيد</th></tr></thead>
+              <tbody>
+                <tr><td>#1042</td><td>منى عبد الرحمن</td><td dir="ltr">0100 111 2233</td><td>اليوم</td><td><span class="tag tag--ok">مسدد</span></td></tr>
+                <tr><td>#1041</td><td>أحمد سيد</td><td dir="ltr">0101 222 3344</td><td>اليوم</td><td><span class="tag tag--ok">مسدد</span></td></tr>
+                <tr><td>#1039</td><td>هدى مصطفى</td><td dir="ltr">0102 333 4455</td><td>٢٨ نوفمبر</td><td><span class="tag tag--bad">متأخر ٣٥٠ ج.م</span></td></tr>
+                <tr><td>#1036</td><td>طارق فؤاد</td><td dir="ltr">0103 444 5566</td><td>٢٥ نوفمبر</td><td><span class="tag tag--ok">مسدد</span></td></tr>
+                <tr><td>#1033</td><td>سارة محمود</td><td dir="ltr">0104 555 6677</td><td>٢٠ نوفمبر</td><td><span class="tag tag--warn">جزئي</span></td></tr>
+                <tr><td>#1030</td><td>يوسف عادل</td><td dir="ltr">0105 666 7788</td><td>١٨ نوفمبر</td><td><span class="tag tag--ok">مسدد</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <div class="modal" id="modal-appointment">
+        <div class="modal__box">
+          <h3>موعد جديد</h3>
+          <form data-add-appointment>
+            <div class="field"><label for="ap-name">اسم المريض</label><input id="ap-name" name="patient" required></div>
+            <div class="field"><label for="ap-doc">الطبيب</label>
+              <select id="ap-doc" name="doctor">
+                <option>د. هدى الشاذلي — باطنة</option><option>د. كريم عبد الله — أطفال</option>
+                <option>د. سلمى فؤاد — جلدية</option><option>د. أحمد شوقي — أسنان</option>
+                <option>د. مروة حسن — نساء</option><option>د. طارق منير — عظام</option>
+              </select></div>
+            <div class="field"><label for="ap-time">الوقت</label><input id="ap-time" name="time" type="time" required></div>
+            <div class="modal__acts">
+              <button class="btn btn--primary btn--sm" type="submit">إضافة الموعد</button>
+              <button class="btn btn--ghost btn--sm" type="button" data-close>إلغاء</button>
+            </div>
+          </form>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+<script src="../assets/js/dash.js"></script>
+</body>
+</html>

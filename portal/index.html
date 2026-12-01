@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>بوابة المريض — مركز تداوي الطبي</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/dash.css">
+</head>
+<body style="visibility:hidden">
+<div class="app">
+  <aside class="side">
+    <div class="side__brand">
+      <span class="side__mark" aria-hidden="true">تد</span>
+      <span><b>مركز تداوي الطبي</b><small>بوابة المريض — ديمو</small></span>
+    </div>
+    <a href="#overview" data-view="overview">نظرة عامة</a><a href="#appointments" data-view="appointments">مواعيدي</a><a href="#prescriptions" data-view="prescriptions">الروشتات</a><a href="#results" data-view="results">التحاليل</a><a href="#invoices" data-view="invoices">الفواتير</a>
+    <div class="side__foot">
+      <a href="../demo/index.html" data-logout>تسجيل الخروج</a>
+      <a href="../index.html">الموقع الرئيسي ↗</a>
+    </div>
+  </aside>
+  <div class="side__backdrop"></div>
+  <div class="main">
+    <header class="topbar">
+      <button class="burger-dash" type="button" aria-label="القائمة">☰</button>
+      <h1 id="view-title">نظرة عامة</h1>
+      <label class="search"><input type="search" placeholder="ابحث باسم المريض أو رقم الملف…" aria-label="بحث"></label>
+      <div class="topbar__user">
+        <span class="avatar" data-user-initial>م</span>
+        <span><b data-user-name>منى عبد الرحمن</b><small data-user-role>مريضة — ملف ١٠٤٢</small></span>
+      </div>
+    </header>
+    <div class="content" data-shell="patient" style="visibility:hidden">
+
+      <section data-panel="overview">
+        <div class="page-title">
+          <div><h2>أهلًا، <span data-user-name>—</span></h2><p>ملفك الطبي رقم ١٠٤٢ — آخر تحديث: اليوم</p></div>
+          <div class="toolbar"><a class="btn btn--primary btn--sm" href="../booking.html">احجز موعدًا جديدًا</a></div>
+        </div>
+        <div class="kpis">
+          <div class="kpi"><small>موعدك القادم</small><b>اليوم ٦:٣٠ م</b><span class="up">د. هدى الشاذلي</span></div>
+          <div class="kpi"><small>نتائج جاهزة</small><b>٢</b><span class="up">تحاليل اليوم</span></div>
+          <div class="kpi"><small>روشتات سارية</small><b>١</b><span class="up">حتى ٢٠ ديسمبر</span></div>
+          <div class="kpi"><small>رصيد مستحق</small><b>٠ ج.م</b><span class="up">مسدد بالكامل</span></div>
+        </div>
+        <div class="two">
+          <div class="panel">
+            <div class="panel__head"><div><h3>موعدك القادم</h3><p>باطنة — د. هدى الشاذلي</p></div></div>
+            <div class="panel__body">
+              <div class="tl"><div class="tl__time">٦:٣٠ م</div><div><b>الأربعاء ٢ ديسمبر</b><small>الدور الثاني — عيادة ٣ · رقم الدور ٧</small></div><span class="tag tag--ok">مؤكد</span></div>
+              <p style="color:var(--muted);font-size:14px;margin-top:14px">أحضر معك: بطاقة الرقم القومي، تحاليل السكر الأخيرة، وقائمة الأدوية الحالية.</p>
+            </div>
+          </div>
+          <div class="panel">
+            <div class="panel__head"><div><h3>نتائج جديدة</h3><p>رفعها المعمل اليوم</p></div></div>
+            <div class="panel__body">
+              <div class="cards3" style="grid-template-columns:1fr">
+                <div class="mini"><b>سكر صائم — ٩٢</b><p>داخل المعدل الطبيعي · اليوم ٩:١٥ ص</p></div>
+                <div class="mini"><b>صورة دم كاملة</b><p>الهيموجلوبين ١٢٫٨ · اليوم ٩:٢٠ ص</p></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section data-panel="appointments" hidden>
+        <div class="page-title"><div><h2>مواعيدي</h2><p>القادم والسابق</p></div></div>
+        <div class="panel">
+          <div class="panel__head"><div><h3>سجل المواعيد</h3><p>٥ مواعيد</p></div></div>
+          <div class="panel__body" style="padding:0">
+            <table>
+              <thead><tr><th>التاريخ</th><th>الطبيب</th><th>التخصص</th><th>الحالة</th></tr></thead>
+              <tbody>
+                <tr><td>اليوم ٦:٣٠ م</td><td>د. هدى الشاذلي</td><td>باطنة</td><td><span class="tag tag--ok">مؤكد</span></td></tr>
+                <tr><td>١٨ نوفمبر</td><td>د. هدى الشاذلي</td><td>باطنة</td><td><span class="tag tag--info">تمت</span></td></tr>
+                <tr><td>٤ نوفمبر</td><td>د. سلمى فؤاد</td><td>جلدية</td><td><span class="tag tag--info">تمت</span></td></tr>
+                <tr><td>٢١ أكتوبر</td><td>د. أحمد شوقي</td><td>أسنان</td><td><span class="tag tag--info">تمت</span></td></tr>
+                <tr><td>٩ أكتوبر</td><td>د. هدى الشاذلي</td><td>باطنة</td><td><span class="tag tag--bad">لم تحضر</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section data-panel="prescriptions" hidden>
+        <div class="page-title"><div><h2>الروشتات</h2><p>الروشتة السارية وروشتات سابقة</p></div></div>
+        <div class="panel">
+          <div class="panel__head"><div><h3>روشتة ١٨ نوفمبر</h3><p>د. هدى الشاذلي — باطنة · سارية حتى ٢٠ ديسمبر</p></div></div>
+          <div class="panel__body">
+            <table>
+              <thead><tr><th>الدواء</th><th>الجرعة</th><th>المدة</th></tr></thead>
+              <tbody>
+                <tr><td>ميتفورمين ٥٠٠ مجم</td><td>قرص بعد الغداء والعشاء</td><td>٣٠ يومًا</td></tr>
+                <tr><td>فيتامين د ٥٠٠٠٠</td><td>كبسولة أسبوعيًا</td><td>٨ أسابيع</td></tr>
+                <tr><td>أوميجا ٣</td><td>كبسولة يوميًا</td><td>شهر</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section data-panel="results" hidden>
+        <div class="page-title"><div><h2>التحاليل</h2><p>نتائج المعمل والأشعة</p></div></div>
+        <div class="panel">
+          <div class="panel__head"><div><h3>تحاليل اليوم</h3><p>معمل المركز — تم الرفع ٩:٢٠ ص</p></div></div>
+          <div class="panel__body" style="padding:0">
+            <table>
+              <thead><tr><th>التحليل</th><th>النتيجة</th><th>المعدل الطبيعي</th><th>الحالة</th></tr></thead>
+              <tbody>
+                <tr><td>سكر صائم</td><td>٩٢ مجم/دل</td><td>٧٠ – ١٠٠</td><td><span class="tag tag--ok">طبيعي</span></td></tr>
+                <tr><td>هيموجلوبين</td><td>١٢٫٨ جم/دل</td><td>١٢ – ١٦</td><td><span class="tag tag--ok">طبيعي</span></td></tr>
+                <tr><td>كوليسترول كلي</td><td>٢١٨ مجم/دل</td><td>أقل من ٢٠٠</td><td><span class="tag tag--warn">مرتفع قليلًا</span></td></tr>
+                <tr><td>فيتامين د</td><td>١٨ نانوجرام</td><td>٣٠ – ٥٠</td><td><span class="tag tag--bad">منخفض</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section data-panel="invoices" hidden>
+        <div class="page-title"><div><h2>الفواتير</h2><p>كل الفواتير والمدفوعات</p></div></div>
+        <div class="panel">
+          <div class="panel__head"><div><h3>الفواتير</h3><p>٤ فواتير — لا يوجد مستحق</p></div></div>
+          <div class="panel__body" style="padding:0">
+            <table>
+              <thead><tr><th>التاريخ</th><th>البيان</th><th>المبلغ</th><th>الحالة</th></tr></thead>
+              <tbody>
+                <tr><td>اليوم</td><td>تحاليل — سكر وصورة دم</td><td>٣٢٠ ج.م</td><td><span class="tag tag--ok">مسددة</span></td></tr>
+                <tr><td>١٨ نوفمبر</td><td>كشف باطنة</td><td>٢٥٠ ج.م</td><td><span class="tag tag--ok">مسددة</span></td></tr>
+                <tr><td>٤ نوفمبر</td><td>كشف جلدية + جلسة</td><td>٦٠٠ ج.م</td><td><span class="tag tag--ok">مسددة</span></td></tr>
+                <tr><td>٢١ أكتوبر</td><td>حشو أسنان</td><td>٤٥٠ ج.م</td><td><span class="tag tag--ok">مسددة</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </div>
+</div>
+<script src="../assets/js/dash.js"></script>
+</body>
+</html>

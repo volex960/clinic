@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ديمو القالب — مركز تداوي الطبي</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/dash.css">
+<style>
+  .hub{min-height:100vh;display:grid;grid-template-columns:1fr 1fr}
+  .hub__side{background:linear-gradient(150deg,#0a2f39,#0f4c5c 70%,#12697a);color:#e8f2f4;padding:clamp(28px,4vw,56px);display:flex;flex-direction:column;justify-content:center;gap:14px}
+  .hub__side h1{font-size:clamp(26px,3vw,38px)}
+  .hub__side p{opacity:.86;max-width:42ch}
+  .hub__side ul{margin:14px 0 0;padding:0;list-style:none;display:grid;gap:8px;font-size:14.5px;opacity:.9}
+  .hub__main{display:grid;place-items:center;padding:clamp(22px,4vw,48px);background:var(--bg)}
+  .hub__cards{width:min(100%,520px);display:grid;gap:14px}
+  .hcard{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px;display:flex;align-items:center;gap:16px;box-shadow:var(--shadow)}
+  .hcard b{display:block;font-size:16px}
+  .hcard small{color:var(--muted);font-size:13px;display:block;margin-top:2px}
+  .hcard code{background:var(--brand-soft);color:var(--brand-deep);border-radius:6px;padding:2px 7px;font-family:ui-monospace,monospace;font-size:12.5px;direction:ltr;display:inline-block;margin-top:6px}
+  .hcard__ico{width:46px;height:46px;border-radius:13px;background:var(--brand-soft);color:var(--brand);display:grid;place-items:center;font-weight:800;flex:none}
+  .hcard .btn{margin-inline-start:auto}
+  @media (max-width:900px){.hub{grid-template-columns:1fr}.hub__side{display:none}}
+</style>
+</head>
+<body>
+<div class="hub">
+  <aside class="hub__side">
+    <span class="auth__badge">ديمو تفاعلي · بيانات وهمية</span>
+    <h1>قالب موقع عيادة — تداوي</h1>
+    <p>جرّب الموقع كما يراه المريض، ثم ادخل لوحة الاستقبال أو بوابة المريض. كل البيانات وهمية وتحفظ في المتصفح فقط.</p>
+    <ul>
+      <li>✓ لوحة الاستقبال: مواعيد، أطباء، مرضى، فواتير.</li>
+      <li>✓ بوابة المريض: مواعيده، روشتاته، تحاليله.</li>
+      <li>✓ دخول فوري بدون تسجيل — البيانات ظاهرة في البطاقات.</li>
+    </ul>
+  </aside>
+  <main class="hub__main">
+    <div class="hub__cards">
+      <div class="hcard">
+        <span class="hcard__ico">١</span>
+        <div><b>لوحة الاستقبال</b><small>مواعيد اليوم وإضافة موعد</small><code>admin@demo.com / demo1234</code></div>
+        <a class="btn btn--primary btn--sm" href="../admin/index.html">دخول</a>
+      </div>
+      <div class="hcard">
+        <span class="hcard__ico">٢</span>
+        <div><b>بوابة المريض</b><small>حساب المريضة منى عبد الرحمن</small><code>patient@demo.com / demo1234</code></div>
+        <a class="btn btn--primary btn--sm" href="../portal/index.html">دخول</a>
+      </div>
+      <div class="hcard">
+        <span class="hcard__ico">٣</span>
+        <div><b>الموقع</b><small>الصفحة الرئيسية، التخصصات، الحجز</small></div>
+        <a class="btn btn--ghost btn--sm" href="../index.html">معاينة</a>
+      </div>
+      <p style="color:var(--muted);font-size:13px;text-align:center">بيانات الدخول ثابتة في نسخة الديمو فقط، وتحفظ الجلسة في هذا المتصفح.</p>
+    </div>
+  </main>
+</div>
+</body>
+</html>
