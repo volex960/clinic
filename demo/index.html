@@ -41,12 +41,12 @@
       <div class="hcard">
         <span class="hcard__ico">١</span>
         <div><b>لوحة الاستقبال</b><small>مواعيد اليوم وإضافة موعد</small><code>admin@demo.com / demo1234</code></div>
-        <a class="btn btn--primary btn--sm" href="../admin/index.html">دخول</a>
+        <button class="btn btn--primary btn--sm" type="button" data-login="admin">دخول</button>
       </div>
       <div class="hcard">
         <span class="hcard__ico">٢</span>
         <div><b>بوابة المريض</b><small>حساب المريضة منى عبد الرحمن</small><code>patient@demo.com / demo1234</code></div>
-        <a class="btn btn--primary btn--sm" href="../portal/index.html">دخول</a>
+        <button class="btn btn--primary btn--sm" type="button" data-login="patient">دخول</button>
       </div>
       <div class="hcard">
         <span class="hcard__ico">٣</span>
@@ -57,5 +57,23 @@
     </div>
   </main>
 </div>
+<script>
+(function () {
+  var users = {
+    admin: { email: 'admin@demo.com', name: 'د. هدى الشاذلي', role: 'مديرة المركز', kind: 'admin' },
+    patient: { email: 'patient@demo.com', name: 'منى عبد الرحمن', role: 'مريضة — ملف ١٠٤٢', kind: 'patient' }
+  };
+  document.querySelectorAll('[data-login]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var who = btn.getAttribute('data-login');
+      var u = users[who];
+      u.at = Date.now();
+      sessionStorage.setItem('tadawy-demo-session', JSON.stringify(u));
+      window.location.href = who === 'admin' ? '../admin/index.html' : '../portal/index.html';
+    });
+  });
+})();
+</script>
+</script>
 </body>
 </html>
